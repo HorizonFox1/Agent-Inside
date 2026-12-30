@@ -5,6 +5,7 @@
 **一篇真正写给工程师的指南：如何构建可控、安全、可扩展的生产级智能体系统**
 
 
+![作者](https://img.shields.io/badge/作者-南怀中-blue)
 ![协议](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-orange)
 ![更新](https://img.shields.io/badge/更新-2027.1-brightgreen)
 
